@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#13264A"/>
+      <stop offset="100%" stop-color="#081121"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#1D63ED"/>
+      <stop offset="100%" stop-color="#1348B8"/>
+    </linearGradient>
+    <linearGradient id="whiteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCE8F8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Navy Background -->
+  <rect width="1000" height="1000" fill="url(#bgGrad)"/>
+
+  <!-- Subtle architectural ring inside circular safe zone -->
+  <circle cx="500" cy="500" r="420" fill="none" stroke="#1D63ED" stroke-opacity="0.18" stroke-width="3"/>
+  <circle cx="500" cy="500" r="392" fill="none" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <!-- Geometric M Monogram (Centered in Safe Zone) -->
+  <g transform="translate(500, 445)">
+    <!-- Left Vertical Pillar -->
+    <path d="M -185 125 L -185 -135 L -115 -135 L -115 125 Z" fill="url(#whiteGrad)" rx="8"/>
+    <!-- Left Diagonal Stroke -->
+    <path d="M -185 -135 L -110 -135 L 0 25 L 0 112 L -185 -50 Z" fill="url(#accentGrad)"/>
+    <!-- Right Diagonal Stroke -->
+    <path d="M 185 -135 L 110 -135 L 0 25 L 0 112 L 185 -50 Z" fill="url(#whiteGrad)"/>
+    <!-- Right Vertical Pillar -->
+    <path d="M 115 -135 L 185 -135 L 185 125 L 115 125 Z" fill="url(#accentGrad)"/>
+    <!-- Precision Apex Accent Diamond -->
+    <polygon points="0,-138 22,-112 0,-86 -22,-112" fill="#38BDF8"/>
+  </g>
+
+  <!-- Clean MESEIRI Wordmark -->
+  <text x="500" y="695" text-anchor="middle" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="84" font-weight="800" letter-spacing="16" fill="#FFFFFF">MESEIRI</text>
+  <!-- Subtle Blue Accent Bar -->
+  <rect x="435" y="728" width="130" height="6" rx="3" fill="url(#accentGrad)"/>
+</svg>
