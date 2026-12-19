@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://meseiri1014.github.io/sitemap.xml
+Sitemap: https://meseiri.com/sitemap.xml
